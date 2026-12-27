@@ -90,6 +90,7 @@ Fine-tuning constitutes a cornerstone of adapting pre-trained Large Language Mod
 
 - ReFT: Reasoning with Reinforced Fine-Tuning [Paper](https://aclanthology.org/2024.acl-long.402/) ![ACL](https://img.shields.io/badge/ACL-2024-blue)  
 - Training language models to follow instructions with human feedback [Paper](https://arxiv.org/abs/2203.02155) ![arXiv](https://img.shields.io/badge/arXiv-2022-red)  
+- Mastering Complex Control in MOBA Games with Deep Reinforcement Learning (Dual-Clip PPO) [Paper](https://arxiv.org/abs/1912.09729) ![AAAI](https://img.shields.io/badge/AAAI-2020-blue)  
 - Proximal policy optimization algorithms [Paper](https://arxiv.org/abs/1707.06347) ![arXiv](https://img.shields.io/badge/arXiv-2017-red)  
 
 ---
